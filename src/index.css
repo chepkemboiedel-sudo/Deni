@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-paper text-ink font-body;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply min-h-screen;
+  }
+
+  *:focus-visible {
+    @apply outline-2 outline-offset-2 outline-green;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-ink text-paper font-medium px-5 py-3 rounded-xl active:scale-95 transition-transform;
+  }
+
+  .btn-ghost {
+    @apply text-ink-muted font-medium px-5 py-3 rounded-xl hover:bg-ink/5 active:scale-95 transition-transform;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl p-5 shadow-sm border border-black/5;
+  }
+}

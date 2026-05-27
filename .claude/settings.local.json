@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npx create-vite@latest . --template react-ts --force)",
+      "Bash(npm install *)",
+      "Bash(npm test *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(Start-Process -NoNewWindow -FilePath \"npm\" -ArgumentList \"run\",\"dev\" -WorkingDirectory \"C:\\\\Users\\\\Edel Kiprop\\\\Desktop\\\\Deni\")",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Edel Kiprop\\\\Desktop\\\\Deni\\\\.claude\" 2>&1)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node scripts/gen-icons.mjs)"
+    ]
+  }
+}
