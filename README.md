@@ -2,6 +2,8 @@
 
 A debt-clarity PWA for Kenyan borrowers. Converts lender flat fees to real APR, tracks all your loans in one place, and produces an avalanche payoff plan so you know exactly when you'll be free.
 
+Live demo: https://chepkemboiedel-sudo.github.io/Deni/
+
 ## Quick start
 
 ```
